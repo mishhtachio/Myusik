@@ -1,0 +1,4 @@
+mutagen==1.48.1
+pillow==12.3.0
+pygame==2.6.1
+textual==8.2.8

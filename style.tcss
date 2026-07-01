@@ -1,0 +1,106 @@
+Screen {
+    background: #232127;
+    color: #ffffff;
+    layout: vertical;
+    padding: 1 3 0 3;
+}
+
+/* Header Container */
+#header-container {
+    height: 5;
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 1;
+    background: transparent;
+}
+
+/* Main Split Panes */
+#panes-container {
+    height: 1fr;
+    layout: horizontal;
+    padding: 0;
+}
+
+#album-list {
+    width: 35%;
+    height: 100%;
+    border-right: solid #3e3a47;
+    background: transparent;
+}
+
+#track-list {
+    width: 65%;
+    height: 100%;
+    background: transparent;
+    padding-left: 2;
+}
+
+/* Scrollbars */
+ListView {
+    background: transparent;
+    border: none;
+    scrollbar-size: 1 1;
+    scrollbar-color: #3e3a47;
+    scrollbar-color-hover: #b19cd9;
+}
+
+/* ListView ListItems */
+ListItem {
+    background: transparent;
+    padding: 0 1;
+    margin-bottom: 1;
+}
+
+/* Selection Highlight States */
+ListItem.--highlight {
+    background: #332d3a;
+}
+
+ListItem:focus.--highlight {
+    background: #473c54;
+}
+/* Album layout inside ListItem */
+.album-item-container {
+    layout: horizontal;
+    height: 5;
+}
+
+.album-cover {
+    width: 10;
+    height: 5;
+    background: transparent;
+}
+
+.album-meta-container {
+    layout: vertical;
+    align: left middle;
+    width: 1fr;
+    padding-left: 2;
+}
+
+.album-title {
+    text-style: bold;
+    color: #ffffff;
+    height: 1;
+}
+
+.album-artist {
+    color: #b19cd9;
+    text-style: italic;
+    height: 1;
+}
+
+/* Track list item label */
+.track-item-label {
+    color: #ffffff;
+    height: 1;
+    padding-left: 1;
+}
+
+.track-item-label.playing {
+    text-style: underline;
+}
+
+ListItem:focus.--highlight .track-item-label {
+    color: #ffffff;
+}
