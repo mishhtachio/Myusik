@@ -4,6 +4,11 @@ A  minimal TUI music player built with Python and the **Textual** framework. It 
 
 (i just wanted to try out TUI stuff for fun)
 
+## Screenshot
+
+<img width="1061" height="792" alt="Screenshot 2026-07-01 224948" src="https://github.com/user-attachments/assets/ec1df9c7-3f5b-4ffb-9814-d54e34d83191" />
+
+
 ## Keyboard Controls
 
 | Key | Action |
